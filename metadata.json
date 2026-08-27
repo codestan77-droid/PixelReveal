@@ -1,0 +1,6 @@
+{
+  "name": "PixelReveal: Image Guessing Game",
+  "description": "An interactive image guessing game where pictures are hidden under a blurred, opaque grid that unveils with each passing second and wrong guess.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
